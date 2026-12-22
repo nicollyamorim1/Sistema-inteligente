@@ -1,0 +1,491 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#6426a8">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITA+ | Monitoramento inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <h1 class="logo">VITA<span>+</span></h1>
+            <p class="subtitle">Cuidado inteligente</p>
+
+            <nav>
+                <a href="#" class="active" data-page="inicio">⌂ Início</a>
+                <a href="#" data-page="sensores">◉ Sensores</a>
+                <a href="#" data-page="alertas">♧ Alertas</a>
+                <a href="#" data-page="localizacao">⌖ Localização</a>
+                <a href="#" data-page="historico">◷ Histórico</a>
+                <a href="#" data-page="perfil">♙ Perfil</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                Tecnologia a favor de quem mais importa.
+            </div>
+
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-content">
+
+            <!-- CABEÇALHO -->
+            <header class="topbar">
+
+                <div>
+                    <p class="greeting">MONITORAMENTO RESIDENCIAL</p>
+                    <h2>Bem-vindo ao VITA+</h2>
+                </div>
+
+                <div class="user">
+                    <div class="avatar">DM</div>
+                    <div>
+                        <strong>Dona Maria</strong>
+                        <small>72 anos</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- TELA INICIAL -->
+            <section id="inicio" class="page active">
+
+                <!-- BOAS-VINDAS -->
+                <section class="welcome">
+
+                    <div>
+                        <span class="status">● MONITORAMENTO ATIVO</span>
+                        <h2>Mais segurança,<br>mais tranquilidade.</h2>
+                        <p>Acompanhe a segurança de quem você ama.</p>
+
+                        <button id="sosButton" class="sos-button">
+                            ⚠ ACIONAR EMERGÊNCIA
+                        </button>
+                    </div>
+
+                    <div class="welcome-icon">⌂</div>
+
+                </section>
+
+                <!-- RESUMO -->
+                <section class="dashboard">
+
+                    <div class="section-title">
+                        <h2>Resumo da casa</h2>
+                        <p>Visão geral dos dispositivos</p>
+                    </div>
+
+                    <div class="cards">
+
+                        <div class="card">
+                            <div class="card-icon purple">◉</div>
+                            <p>Sensores ativos</p>
+                            <h3>5 de 5</h3>
+                            <small>Todos funcionando</small>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-icon blue">♨</div>
+                            <p>Temperatura</p>
+                            <h3>22°C</h3>
+                            <small>Ambiente normal</small>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-icon green">⌁</div>
+                            <p>Movimentação</p>
+                            <h3>Normal</h3>
+                            <small>Atividade detectada</small>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-icon orange">▣</div>
+                            <p>Portas e janelas</p>
+                            <h3>Fechadas</h3>
+                            <small>Casa protegida</small>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- DISPOSITIVOS E ALERTAS -->
+                <section class="bottom-content">
+
+                    <div class="panel">
+
+                        <h3>Status dos sensores</h3>
+
+                        <div class="sensor">
+                            <span>◉</span>
+                            <div>
+                                <strong>Sensor de movimento</strong>
+                                <small>Sala</small>
+                            </div>
+                            <b>Ativo</b>
+                        </div>
+
+                        <div class="sensor">
+                            <span>▣</span>
+                            <div>
+                                <strong>Sensor de portas</strong>
+                                <small>Entrada</small>
+                            </div>
+                            <b>Ativo</b>
+                        </div>
+
+                        <div class="sensor">
+                            <span>♨</span>
+                            <div>
+                                <strong>Sensor de temperatura</strong>
+                                <small>Quarto</small>
+                            </div>
+                            <b>Ativo</b>
+                        </div>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>Últimos alertas</h3>
+
+                        <div class="alert">
+                            <span>!</span>
+                            <div>
+                                <strong>Sistema funcionando normalmente</strong>
+                                <small>Todos os dispositivos conectados.</small>
+                            </div>
+                        </div>
+
+                        <div class="alert">
+                            <span>✓</span>
+                            <div>
+                                <strong>Casa monitorada</strong>
+                                <small>Nenhuma ocorrência recente.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <footer>
+                    VITA+ © 2026 — Projeto de extensão universitária.
+                </footer>
+
+            </section>
+
+            <!-- TELA DE SENSORES -->
+            <section id="sensores" class="page">
+
+                <div class="section-title">
+                    <h2>Monitoramento dos sensores</h2>
+                    <p>Acompanhe os dispositivos instalados na residência.</p>
+                </div>
+
+                <div class="sensor-update-area">
+
+                    <div>
+                        <strong>Leitura dos dispositivos</strong>
+                        <p id="sensorUpdateTime">Aguardando atualização</p>
+                    </div>
+
+                    <button type="button" id="updateSensorsButton">
+                        Atualizar leituras
+                    </button>
+
+                </div>
+
+                <div class="cards">
+
+                    <div class="card">
+                        <div class="card-icon purple">◉</div>
+                        <p>Sensor de movimento</p>
+                        <h3 id="movementSensor">Normal</h3>
+                        <small>Localização: Sala</small>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon blue">♨</div>
+                        <p>Sensor de temperatura</p>
+                        <h3 id="temperatureSensor">22°C</h3>
+                        <small>Localização: Quarto</small>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon orange">▣</div>
+                        <p>Sensor de porta</p>
+                        <h3 id="doorSensor">Fechada</h3>
+                        <small>Localização: Entrada</small>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon green">⌁</div>
+                        <p>Sensor de presença</p>
+                        <h3 id="presenceSensor">Normal</h3>
+                        <small>Localização: Cozinha</small>
+                    </div>
+
+                </div>
+
+                <p class="sensor-note">
+                    * Leituras simuladas para demonstração. Nenhum dispositivo físico está conectado.
+                </p>
+
+            </section>
+
+            <!-- TELA DE ALERTAS -->
+            <section id="alertas" class="page">
+
+                <div class="section-title">
+                    <h2>Central de alertas</h2>
+                    <p>Acompanhe as notificações da residência.</p>
+                </div>
+
+                <div class="panel alert-panel">
+                    <h3>Notificações recentes</h3>
+                    <div id="alertList"></div>
+                </div>
+
+                <p class="sensor-note">
+                    * Notificações demonstrativas geradas pelas leituras simuladas.
+                </p>
+
+            </section>
+
+            <!-- TELA DE LOCALIZAÇÃO -->
+            <section id="localizacao" class="page">
+
+                <div class="section-title">
+                    <h2>Localização da residência</h2>
+                    <p>Visualização dos ambientes monitorados.</p>
+                </div>
+
+                <div class="location-summary">
+
+                    <div>
+                        <span>RESIDÊNCIA MONITORADA</span>
+                        <h3>Casa da Dona Maria</h3>
+                        <p>4 ambientes cadastrados</p>
+                    </div>
+
+                    <div class="location-icon">⌂</div>
+
+                </div>
+
+                <div class="panel house-panel">
+
+                    <h3>Planta ilustrativa da residência</h3>
+
+                    <div class="house-grid">
+
+                        <div class="room">
+                            <span class="room-icon">🛋</span>
+                            <h4>Sala</h4>
+                            <p>Sensor de movimento</p>
+                            <span class="room-status">● Monitorado</span>
+                        </div>
+
+                        <div class="room">
+                            <span class="room-icon">🛏</span>
+                            <h4>Quarto</h4>
+                            <p>Sensor de temperatura</p>
+                            <span class="room-status">● Monitorado</span>
+                        </div>
+
+                        <div class="room">
+                            <span class="room-icon">🍽</span>
+                            <h4>Cozinha</h4>
+                            <p>Sensor de presença</p>
+                            <span class="room-status">● Monitorado</span>
+                        </div>
+
+                        <div class="room">
+                            <span class="room-icon">🚪</span>
+                            <h4>Entrada</h4>
+                            <p>Sensor de porta</p>
+                            <span class="room-status">● Monitorado</span>
+                        </div>
+
+                    </div>
+
+                    <div class="house-legend">
+                        <span>●</span>
+                        Ambientes com monitoramento cadastrado
+                    </div>
+
+                </div>
+
+                <p class="sensor-note">
+                    * Planta ilustrativa. Os ambientes e sensores são dados demonstrativos, sem localização física em tempo real.
+                </p>
+
+            </section>
+
+            <!-- TELA DE HISTÓRICO -->
+            <section id="historico" class="page">
+
+                <div class="section-title">
+                    <h2>Histórico de atividades</h2>
+                    <p>Consulte os registros da residência.</p>
+                </div>
+
+                <div class="panel history-panel">
+
+                    <h3>Atividades recentes</h3>
+
+                    <div id="historyList"></div>
+
+                </div>
+
+                <p class="sensor-note">
+                    * Registros gerados pelas simulações dos sensores e armazenados no navegador.
+                </p>
+
+            </section>
+
+            <!-- TELA DE PERFIL -->
+            <section id="perfil" class="page">
+
+                <div class="section-title">
+                    <h2>Perfil da pessoa monitorada</h2>
+                    <p>Informações e contatos da pessoa acompanhada.</p>
+                </div>
+
+                <!-- DADOS PESSOAIS -->
+                <div class="panel profile-panel">
+
+                    <div class="profile-header">
+
+                        <div class="profile-avatar">DM</div>
+
+                        <div>
+                            <h3>Dona Maria</h3>
+                            <p>Pessoa monitorada</p>
+                            <span class="profile-status">● Cadastro demonstrativo</span>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-details">
+
+                        <div class="profile-field">
+                            <small>Idade</small>
+                            <strong>72 anos</strong>
+                        </div>
+
+                        <div class="profile-field">
+                            <small>Data de nascimento</small>
+                            <strong>15/04/1954</strong>
+                        </div>
+
+                        <div class="profile-field">
+                            <small>Residência</small>
+                            <strong>Casa monitorada</strong>
+                        </div>
+
+                        <div class="profile-field">
+                            <small>Status do sistema</small>
+                            <strong>Monitoramento ativo</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTATOS DE EMERGÊNCIA -->
+                <div class="panel emergency-panel">
+
+                    <h3>Contatos de emergência</h3>
+
+                    <p class="form-description">
+                        Cadastre pessoas que poderão ser contatadas em uma emergência.
+                    </p>
+
+                    <form id="emergencyForm">
+
+                        <div class="form-group">
+                            <label for="contactName">Nome completo</label>
+                            <input
+                                type="text"
+                                id="contactName"
+                                placeholder="Ex.: Ana Ferreira"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactRelation">Parentesco ou relação</label>
+                            <input
+                                type="text"
+                                id="contactRelation"
+                                placeholder="Ex.: Filha"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactPhone">Telefone</label>
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                placeholder="(65) 99999-9999"
+                                required
+                            >
+                        </div>
+
+                        <button type="submit" class="add-contact-button">
+                            + Adicionar contato
+                        </button>
+
+                    </form>
+
+                    <div class="contact-list-area">
+                        <h3>Contatos cadastrados</h3>
+                        <div id="contactList"></div>
+                    </div>
+
+                </div>
+
+                <!-- INFORMAÇÕES IMPORTANTES -->
+                <div class="panel important-panel">
+
+                    <h3>Informações importantes</h3>
+
+                    <p>
+                        Este espaço poderá armazenar informações relevantes
+                        para os familiares e responsáveis pela pessoa monitorada.
+                    </p>
+
+                    <small>
+                        Os dados apresentados são fictícios e servem apenas
+                        para demonstração do projeto.
+                    </small>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
